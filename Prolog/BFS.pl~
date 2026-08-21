@@ -1,0 +1,20 @@
+bfs([Goal|Path]|_],[Goal]|Path]).
+bfs([Path|Paths],Goal,Soultion):-
+    extend(Path,NewPaths),
+    append(Paths,NewPaths,Paths1),
+    bfs(Paths1,Goal.Solution).
+
+extend([Node|Path],NewPaths):-
+    findall([NewNode,Node|Path],(edge(Node,NewNode),not(member(NewNode,[Node|Path]))),NewPaths).
+
+prolog code for DFS:
+dfs(Node,Goal,Path):-
+    dfs_helper(Node,Goal,[Node],Path).
+
+dfs_helper(Goal,Goal,Path,Path).
+dfs_helper(Node,Goal,Visited,Path):-
+    edge(Node,NextNode),
+    not(member(NextNode,Visited)],
+    dfs_helper(NextNode,Goal,[NextNode|Visited],Path).
+
+

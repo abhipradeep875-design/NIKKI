@@ -13,7 +13,7 @@ void merge(int a[] , int low , int mid, int high)
         }
         else {
             temp[k++] = a[j++];
-        }
+        } 
     }
     while( i<= mid)
     temp[k++] = a[i++];

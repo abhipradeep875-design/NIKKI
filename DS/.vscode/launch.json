@@ -2,6 +2,34 @@
   "version": "0.2.0",
   "configurations": [
     {
+      "type": "java",
+      "name": "Percentage",
+      "request": "launch",
+      "mainClass": "Percentage",
+      "projectName": "DS_acd32034"
+    },
+    {
+      "type": "java",
+      "name": "methodoverload",
+      "request": "launch",
+      "mainClass": "methodoverload",
+      "projectName": "DS_acd32034"
+    },
+    {
+      "type": "java",
+      "name": "student",
+      "request": "launch",
+      "mainClass": "student",
+      "projectName": "DS_acd32034"
+    },
+    {
+      "type": "java",
+      "name": "main",
+      "request": "launch",
+      "mainClass": "main",
+      "projectName": "DS_acd32034"
+    },
+    {
       "name": "C/C++ Runner: Debug Session",
       "type": "cppdbg",
       "request": "launch",
